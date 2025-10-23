@@ -274,11 +274,6 @@ class ColorSegmenter:
         self.fig.canvas.mpl_connect('button_press_event', self.on_click)
         self.set_point(760, 670)
 
-        # Инструкция
-        plt.figtext(0.02, 0.98,
-                    "ИНСТРУКЦИЯ:\n1. Кликните на изображении чтобы выбрать цвет\n2. Сравните результаты RGB, HSV и LAB",
-                    fontsize=10, bbox=dict(boxstyle='round', facecolor='lightgreen', alpha=0.8))
-
         plt.tight_layout()
         plt.show()
 
